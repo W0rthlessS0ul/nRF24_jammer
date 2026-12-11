@@ -40,6 +40,7 @@ This amazing jammer is built on the **ESP32** architecture integrated with **con
 |--------------|---------------------------------------------------------------------|
 | Flipper Zero | [FZ_nRF24_jammer](https://github.com/W0rthlessS0ul/FZ_nRF24_jammer) |
 | LOLIN32 Lite | [nRF24_jammer](https://github.com/gitati16/nRF24_jammer)            |
+| M5StickC Plus2 | [nRF24_jammer-M5StickC-Plus2](https://github.com/Valjhonson/nRF24_jammer-M5StickC-Plus2) |
 
 -----
 
