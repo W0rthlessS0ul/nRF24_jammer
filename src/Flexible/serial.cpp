@@ -1099,8 +1099,8 @@ bool handleSetNrf24Command(String *args, int argCount, bool web_command, String 
   }
 
   nrf24_count = pairCount;
-  memcpy(ce_pins, 0, sizeof(ce_pins));
-  memcpy(csn_pins, 0, sizeof(csn_pins));
+  memset(ce_pins, 0, sizeof(ce_pins));
+  memset(csn_pins, 0, sizeof(csn_pins));
   for ( int i = 0; i < nrf24_count; i++ )
   {
     ce_pins[i]  = new_ce[i];
